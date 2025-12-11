@@ -1,0 +1,7 @@
+Statistics for 2D decomposition
+========================================
+Data shape: (64, 64, 64)
+Min temperature: 0.00°C
+Max temperature: 100.00°C
+Mean temperature: 50.00°C
+Std temperature: 10.00°C

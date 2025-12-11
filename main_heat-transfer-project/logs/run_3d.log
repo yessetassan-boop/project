@@ -1,0 +1,31 @@
+========================================
+3D DECOMPOSITION - HEAT TRANSFER
+========================================
+Processes: 8
+Global grid: 32x32x32
+Process grid: 2 x 2 x 2
+Local grid: 16x16x16
+Iteration 0/500
+Iteration 50/500
+Iteration 100/500
+Iteration 150/500
+Iteration 200/500
+Iteration 250/500
+Iteration 300/500
+Iteration 350/500
+Iteration 400/500
+Iteration 450/500
+
+========== RESULTS ==========
+Total time: 0.0635011 seconds
+Max process time: 0.0635011 seconds
+Min process time: 0.0564102 seconds
+Avg process time: 0.0595633 seconds
+Load imbalance: 11.9047%
+Data written to data/heat_3d_rank_0.bin
+
+=== TEMPERATURE RANGE ===
+Global min: 0 °C
+Global max: 100 °C
+Global avg: 11.3962 °C
+✓ Temperature range is CORRECT (0-100°C)

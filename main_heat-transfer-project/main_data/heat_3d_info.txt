@@ -1,0 +1,6 @@
+local_NX: 16
+local_NY: 16
+local_NZ: 16
+PX: 2
+PY: 2
+PZ: 2

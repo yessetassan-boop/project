@@ -1,0 +1,7 @@
+Statistics for 1D decomposition
+========================================
+Data shape: (64, 64, 64)
+Min temperature: 1.56°C
+Max temperature: 100.00°C
+Mean temperature: 50.78°C
+Std temperature: 28.86°C

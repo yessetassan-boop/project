@@ -1,0 +1,11 @@
+3D Decomposition Results
+=======================
+Processes: 8
+Process grid: 2x2x2
+Grid: 32x32x32
+Iterations: 500
+Total time: 0.0635011 seconds
+Max process time: 0.0635011 seconds
+Min process time: 0.0564102 seconds
+Avg process time: 0.0595633 seconds
+Load imbalance: 11.9047%

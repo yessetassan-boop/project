@@ -1,0 +1,58 @@
+============================================================
+HEAT TRANSFER VISUALIZATION
+============================================================
+
+Processing 1D decomposition...
+Combining 1D data...
+  No 1D data files found
+  Combined shape: (64, 64, 64)
+  Temperature range: 1.56 to 100.00 °C
+  Creating VTK: 64x64x64 = 262144 points
+  Creating slice images...
+    Data range: 1.56 to 100.00 °C
+  Statistics saved to results/stats_1d.txt
+
+Processing 2D decomposition...
+Combining 2D data...
+  Grid: 2x2, Local: 32x32x64
+  Combined shape: (64, 64, 64)
+  Temperature range: 0.00 to 100.00 °C
+  Creating VTK: 64x64x64 = 262144 points
+  Creating slice images...
+    Data range: 0.00 to 100.00 °C
+  Statistics saved to results/stats_2d.txt
+
+Processing 3D decomposition...
+Combining 3D data...
+  Grid: 2x2x2, Local: 16x16x16
+  Combined shape: (32, 32, 32)
+  Temperature range: 0.00 to 100.00 °C
+  Creating VTK: 32x32x32 = 32768 points
+  Creating slice images...
+    Data range: 0.00 to 100.00 °C
+  Statistics saved to results/stats_3d.txt
+
+Analyzing performance...
+  results/performance_1d.txt not found
+  Found results/performance_2d.txt
+  Found results/performance_3d.txt
+  Created performance comparison plot
+
+============================================================
+VISUALIZATION COMPLETE!
+============================================================
+
+Generated files:
+  results/vtk/heat_*.vtk - Paraview files
+  images/*_slice.png     - 2D slice images
+  results/stats_*.txt    - Statistics files
+  images/performance_comparison.png - Performance comparison
+
+To view in Paraview:
+1. Open Paraview
+2. File -> Open -> Select .vtk file
+3. Click 'Apply'
+4. Use visualization filters:
+   - Slice: for 2D slices
+   - Contour: for isosurfaces
+   - Volume: for 3D volume rendering

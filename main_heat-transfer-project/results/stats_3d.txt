@@ -1,0 +1,7 @@
+Statistics for 3D decomposition
+========================================
+Data shape: (32, 32, 32)
+Min temperature: 0.00°C
+Max temperature: 100.00°C
+Mean temperature: 11.40°C
+Std temperature: 23.35°C
